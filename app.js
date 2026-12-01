@@ -1294,12 +1294,12 @@ function injectAmbientBg() {
 
 /** Latest public event — featured on Events and shown site-wide via the top banner. */
 var LATEST_EVENT = {
-  name: "Halloween Run",
-  shortDate: "Sun 1 Nov",
-  dateLabel: "1 November 2026",
+  name: "FG Monthly Community Ride- Christmas Edition",
+  shortDate: "Sun 20 Dec",
+  dateLabel: "20 December 2026",
   time: "5:00 AM onwards",
-  location: "Sanjeevaiah Park,Hyderabad",
-  registerUrl: "https://ifinish.in/running/FGHR",
+  location: "SmartBike Point Narsingi",
+  registerUrl: "https://ifinish.in/cycling/FGCR",
   pageUrl: "events.html#latest-event"
 };
 
